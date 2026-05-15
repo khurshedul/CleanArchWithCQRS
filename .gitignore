@@ -1,0 +1,12 @@
+﻿bin/
+obj/
+*.user
+.vs/
+*.suo
+appsettings.Development.json
+appsettings.Production.json
+.docker/
+logs/
+*.log
+.idea/
+.vscode/
